@@ -129,8 +129,6 @@ A service-booking website interface inspired by Urban Company, built using React
 
 People's University, Bhopal
 
-Graduation: 2022
-
 ---
 
 ## 📜 Certifications
