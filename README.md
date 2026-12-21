@@ -27,7 +27,7 @@
 ## 📌 Projects
 
 🌐 Portfolio
-🔗 https://nehal-nizam-portfolio.netlify.app
+🔗 https://md-nizamuddin-portfolio.netlify.app/
 
 🏏 Cricket Website
 🔗 https://cricket-website-6.netlify.app
@@ -51,11 +51,11 @@
 
 ## 📫 Contact Me
 
-📧 [nizamuddindbg21@gmail.com](mailto:nizamuddindbg21@gmail.com)
+📧 [nizamuddin.dev6@gmail.com](mailto:nizamuddin.dev6@gmail.com)
 📱 +91 7492978991
 
 🔗 GitHub: https://github.com/nizamnehal
-🔗 LinkedIn: https://www.linkedin.com/in/md-nizam-nehal21
+🔗 LinkedIn: https://www.linkedin.com/in/md-nizam-nehal
 
 ---
 
